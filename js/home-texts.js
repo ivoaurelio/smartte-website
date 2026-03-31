@@ -10,11 +10,11 @@ const homeTexts = {
     "hero.subtitle": "Smartte Technology é uma empresa de base tecnológica especializada em estruturar, otimizar e escalar operações por meio de soluções inteligentes, consultoria estratégica e desenvolvimento de novos negócios.",
     "hero.btn": "DESCUBRA SOLUÇÕES",
     "feature.1.title": "CONSULTORIA ESPECIALIZADA",
-    "feature.1.desc": "Impremente, estruture ou escale o seu negócio na área de meios de pagamento, autenticação forte, assinaturas digitais e smartcards",
+    "feature.1.desc": "Implemente, estruture ou escale o seu negócio na área de meios de pagamento, autenticação forte, assinaturas digitais e smartcards",
     "feature.2.title": "SMARTTE CARE SYSTEM",
     "feature.2.desc": "Uma solução completa para a o controle e gestão de manutenção em clínicas odontológicas e estéticas.",
     "feature.3.title": "DESENVOLVIMENTO DE NEGÓCIOS",
-    "feature.3.desc": "Nossa experiência em negócios digitais a seu serviço.",
+    "feature.3.desc": "Nossa expertise aplicada à construção e crescimento do seu negócio digital.",
     "footer.copy": "&copy; 2026 Smartte Technology. Todos os direitos reservados."
 };
 
