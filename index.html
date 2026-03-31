@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title"></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="nav-logo">
+            <img data-img="nav.logo" style="height: 48px; width: auto; object-fit: contain;">
+        </a>
+        <div class="nav-links">
+            <a href="#" class="active" data-i18n="nav.home"></a>
+            <a href="#" data-i18n="nav.solutions"></a>
+            <a href="#" data-i18n="nav.platforms"></a>
+            <a href="#" data-i18n="nav.company"></a>
+            <a href="#" data-i18n="nav.contact"></a>
+            <!-- Botão especial para quem vai fazer login no admin -->
+            <a href="login.html" style="color: var(--cyan-primary); border: 1px solid var(--cyan-primary); padding: 5px 15px; border-radius: 20px;" data-i18n="nav.login"></a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 data-i18n="hero.title"></h1>
+            <p data-i18n="hero.subtitle"></p>
+        </div>
+        <div class="hero-image">
+            <img data-img="hero.image">
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section">
+        <div class="feature-card">
+            <div class="feature-icon" style="justify-content: center;">
+                <img data-img="feature.1.icon" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <h3 data-i18n="feature.1.title"></h3>
+            <p data-i18n="feature.1.desc"></p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon" style="justify-content: center;">
+                <img data-img="feature.2.icon" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <h3 data-i18n="feature.2.title"></h3>
+            <p data-i18n="feature.2.desc"></p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon" style="justify-content: center;">
+                <img data-img="feature.3.icon" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <h3 data-i18n="feature.3.title"></h3>
+            <p data-i18n="feature.3.desc"></p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img data-img="footer.logo" style="height: 40px; object-fit: contain;">
+            </div>
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <span>+55 51 98111-3723</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>contato@smartte.com.br</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>smartte.com.br</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" data-i18n="footer.copy">
+        </div>
+    </footer>
+
+    <!-- Textos e Imagens do Home injetados via JS -->
+    <script src="js/home-texts.js"></script>
+    <script src="js/home-images.js"></script>
+</body>
+</html>
